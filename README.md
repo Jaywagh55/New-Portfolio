@@ -1,17 +1,25 @@
-# React + Vite
+# Jay Wagh — AI/ML Engineer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Live site: https://jaywaghportfolio.netlify.app/
 
-Currently, two official plugins are available:
+Clean, minimal, fully responsive portfolio for Jay Wagh, Junior AI/ML Engineer based in Pune, Maharashtra — projects, internships, skills, certifications, resume, and a working contact form (EmailJS).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech
 
-## React Compiler
+- Static HTML/CSS/JavaScript (single self-contained `index.html`, assets inlined)
+- EmailJS for contact-form delivery
+- Netlify continuous deployment from the `main` branch
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Build & deploy
 
-## Expanding the ESLint configuration
+```bash
+npm run build   # copies index.html, _headers and robots.txt into dist/
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# Jay_Portfolio
+Netlify runs `npm run build` and publishes `dist/` automatically on every push to `main` (see `netlify.toml`).
+
+## Contact
+
+- Email: jaywagh58@gmail.com
+- GitHub: https://github.com/Jaywagh55
+- LinkedIn: https://www.linkedin.com/in/jay-wagh-83020925a
